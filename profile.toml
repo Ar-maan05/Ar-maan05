@@ -1,0 +1,173 @@
+# Everything the profile says lives here. Edit this, then run build.py;
+# README.md and assets/ are generated and get overwritten.
+
+# repos drawn in gold everywhere
+highlight = ["systemd/systemd", "torvalds/linux"]
+
+[person]
+name = "Armaan Sandhu"
+login = "Ar-maan05"
+tagline = [
+  "i find and fix bugs in systemd and the linux userspace",
+  "around it, security bugs included.",
+]
+school = "WPI computer science, BS/MS '29, 4.0 GPA"
+site = "https://ar-maan05.github.io"
+linkedin = "https://www.linkedin.com/in/asandhu05"
+email = "asandhu@wpi.edu"
+
+# short names for the "where my code ships" index; anything not listed uses the repo name
+[names]
+"lightpanda-io/browser" = "lightpanda"
+"torvalds/linux" = "linux"
+"crmne/spotifast" = "spotifast"
+
+# merges that never went through a GitHub pull request
+[[extra_merges]]
+repo = "torvalds/linux"
+date = "2026-10-21"
+
+[[extra_merges]]
+repo = "strongswan/strongswan"
+date = "2026-10-22"
+
+[[extra_merges]]
+repo = "curl/curl"
+date = "2026-10-23"
+
+[[extra_merges]]
+repo = "curl/curl"
+date = "2026-10-24"
+
+[[extra_merges]]
+repo = "curl/curl"
+date = "2026-10-24"
+
+[[extra_merges]]
+repo = "curl/curl"
+date = "2026-11-02"
+
+# rows: figure is the big number or word on the left, label sits under it.
+# italic = true sets the figure as an italic word instead of a numeral.
+# accent = true draws the figure in gold.
+
+[[advisories]]
+figure = "9.9"
+label = "critical"
+accent = true
+title = "lxc/incus"
+text = "restricted projects reach host files and host root through disk devices and VM disks"
+link = "ghsa"
+url = "https://github.com/lxc/incus/security/advisories/GHSA-4375-qwr5-8vjj"
+
+[[advisories]]
+figure = "7.8"
+label = "high"
+title = "liske/needrestart"
+text = "local root via a forged session cgroup and the notify-send hook. i wrote all three patches and coordinated the disclosure"
+link = "CVE-2026-124757"
+url = "https://ubuntu.com/security/CVE-2026-124757"
+
+[[advisories]]
+figure = "7.5"
+label = "high"
+title = "lightpanda-io/browser"
+text = "heap buffer overflow in Frame.buf via long element and tag names"
+link = "ghsa"
+url = "https://github.com/lightpanda-io/browser/security/advisories/GHSA-3jpq-xwf3-rwr6"
+
+[[advisories]]
+figure = "6.5"
+label = "medium"
+title = "lxc/incus"
+text = "bucket GET and list disclose default-project S3 keys to inheriting projects"
+link = "ghsa"
+url = "https://github.com/lxc/incus/security/advisories/GHSA-92jx-73cc-wf5v"
+
+[[merges]]
+figure = "100x"
+accent = true
+label = "faster"
+title = "systemd/systemd"
+text = "systemctl: make list-dependencies --all over 100x faster"
+link = "#43952"
+url = "https://github.com/systemd/systemd/pull/43952"
+
+[[merges]]
+figure = "6.6x"
+label = "faster hashing"
+title = "systemd/systemd"
+text = "siphash24: force inlining of the round, short-key hashing across all of systemd's hashmaps"
+link = "#43714"
+url = "https://github.com/systemd/systemd/pull/43714"
+
+[[merges]]
+figure = "2.5x"
+label = "faster reads"
+title = "systemd/systemd"
+text = "journalctl: the read path is 1.7x to 2.5x faster"
+link = "#43663"
+url = "https://github.com/systemd/systemd/pull/43663"
+
+[[merges]]
+figure = "asyncio"
+italic = true
+label = "cpython core"
+title = "python/cpython"
+text = "avoid copying the unsent remainder of a bytes write in asyncio selector transports"
+link = "#159504"
+url = "https://github.com/python/cpython/pull/159504"
+
+[[merges]]
+figure = "sudoers"
+italic = true
+label = "strict mode"
+title = "sudo-project/sudo"
+text = "toke.l: check the whole argument regex in strict mode"
+link = "#573"
+url = "https://github.com/sudo-project/sudo/pull/573"
+
+[[projects]]
+figure = "22k+"
+label = "pypi downloads"
+title = "mcp-persist"
+text = "durable persistence for MCP servers; Redis, SQLite or Postgres, clients resume where thier last event left off. in production"
+link = "github"
+url = "https://github.com/Ar-maan05/mcp-persist"
+
+[[projects]]
+figure = "252/252"
+label = "attacks blocked"
+title = "agentfence"
+text = "learns the smallest Landlock policy an AI coding agent needs, never grants credentials, enforces it without root"
+link = "github"
+url = "https://github.com/Ar-maan05/agentfence"
+
+[[projects]]
+figure = "x86_64"
+italic = true
+label = "microkernel"
+title = "RunixOS"
+text = "capability-based microkernel in Rust. independant study at WPI, advised by Prof. Craig Wills"
+link = "github"
+url = "https://github.com/Ar-maan05/Runix"
+
+[[also]]
+title = "mlrouter"
+url = "https://mlrouter.com"
+
+[[also]]
+title = "patchproof"
+url = "https://github.com/Ar-maan05/patchproof"
+
+[[also]]
+title = "codebase-rag"
+url = "https://github.com/Ar-maan05/codebase-rag"
+
+[[also]]
+title = "rag-timetravel"
+url = "https://github.com/Ar-maan05/rag-timetravel"
+
+[[also]]
+title = "TokenDrift"
+url = "https://github.com/Ar-maan05/TokenDrift"
